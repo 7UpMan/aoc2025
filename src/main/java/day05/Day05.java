@@ -9,7 +9,7 @@ import java.util.List;
 import java.util.Objects;
 
 /**
- * To solve https://adventofcode.com/2025/day/XX
+ * To solve https://adventofcode.com/2025/day/5
  * Solutions:
  * https://www.reddit.com/r/adventofcode/comments/1pemdwd/2025_day_5_solutions/
  * 

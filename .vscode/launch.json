@@ -3,6 +3,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Day12",
+            "request": "launch",
+            "mainClass": "day12.Day12",
+            "projectName": "aoc2025"
+        },
+        {
+            "type": "java",
+            "name": "Day08",
+            "request": "launch",
+            "mainClass": "day08.Day08",
+            "projectName": "aoc2025"
+        },
+        {
+            "type": "java",
             "name": "Day07",
             "request": "launch",
             "mainClass": "day07.Day07",

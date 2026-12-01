@@ -11,7 +11,7 @@ import java.util.Objects;
 import java.util.stream.Collectors;
 
 /**
- * To solve https://adventofcode.com/2025/day/XX
+ * To solve https://adventofcode.com/2025/day/6
  * Solutions:
  * https://www.reddit.com/r/adventofcode/comments/1pfguxk/2025_day_6_solutions/
  * 
