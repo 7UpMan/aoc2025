@@ -3,3 +3,8 @@
 
 # Ignore all resources files (likely contains puzzle inputs)
 src/main/resources/
+
+# Ignore day 9, 10 and 12 until they are done.
+src/main/java/day09/Day09.java
+src/main/java/day10/Day10.java
+src/main/java/day12/Day12.java
